@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Test2 — Web Game Hub</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="sidebar">
+    <h2>Game Hub</h2>
+    <div id="gamesList">Loading...</div>
+    <h3>Upload (JSON)</h3>
+    <textarea id="upload" rows="8">{
+  "title": "Mini-level",
+  "author": "web-creator",
+  "spawn": [0, 2, 5],
+  "parts": [
+    {"pos": [0,0,0], "size": [10,1,10], "color": [200,200,200]},
+    {"pos": [3,1,0], "size": [2,2,2], "color": [255,150,0], "canCollect": true, "points": 5}
+  ]
+}</textarea>
+    <button id="uploadBtn">Upload</button>
+    <div id="status"></div>
+  </div>
+  <div id="viewport">
+    <canvas id="c"></canvas>
+  </div>
+  <script src="https://unpkg.com/three@0.154.0/build/three.min.js"></script>
+  <script src="https://unpkg.com/three@0.154.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="/main.js"></script>
+</body>
+</html>
